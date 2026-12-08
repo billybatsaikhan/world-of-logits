@@ -1,5 +1,6 @@
 ref                                           title                               author     lastRunTime                 totalVotes  
 --------------------------------------------  ----------------------------------  ---------  --------------------------  ----------  
+                                              [Private Notebook]                             2010-04-01 00:00:00                  0  
 billybato/fork-kill-test-qwen3-gsm8k          Fork kill test Qwen3 GSM8K          BillyBato  2026-12-08 08:55:02.417000           0  
 billybato/arc-2026-agi2-exp48-hybrid-prog     ARC 2026 AGI2 exp48 hybrid prog     BillyBato  2026-10-28 02:13:45.060000           0  
 billybato/arc-2026-agi2-exp48-prog-smoke      ARC 2026 AGI2 exp48 prog smoke      BillyBato  2026-10-27 21:09:23.887000           0  
@@ -9,4 +10,3 @@ billybato/arc-2026-agi2-exp46-hybrid-judge    ARC 2026 AGI2 exp46 hybrid judge  
 billybato/arc-2026-agi2-exp47-lora-compress   ARC 2026 AGI2 exp47 lora compress   BillyBato  2026-10-25 06:32:50.047000           0  
 billybato/arc-2026-agi3-exp45-c5-world-model  ARC 2026 AGI3 exp45 c5 world model  BillyBato  2026-10-24 08:22:00.110000           0  
 billybato/arc-2026-agi2-exp44-judge-probe     ARC 2026 AGI2 exp44 judge probe     BillyBato  2026-10-24 06:47:32.007000           0  
-billybato/arc-2026-agi2-exp43-hybrid-ext      ARC 2026 AGI2 exp43 hybrid ext      BillyBato  2026-10-24 05:02:54.113000           0  
