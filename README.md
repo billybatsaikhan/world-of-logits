@@ -8,6 +8,7 @@ GitHub Actions run the experiments on Kaggle GPUs, so a run can be started and r
 |---|---|---|
 | Start a run of an experiment | `control/run.txt`, first line = experiment folder, such as `experiments/fork_kill_test` | `run` pushes to Kaggle on the GPU named in `accelerator.txt`, posts progress every 15 minutes, waits up to about 5.5 hours, then saves results |
 | Watch a kernel that is already queued or running, then save its results | `control/watch.txt`, first line = `user/kernel-slug` | `watch` posts progress every 15 minutes |
+| Delete a Kaggle notebook and its queued runs | `control/delete.txt`, first line = `user/kernel-slug` | `delete` |
 | Fetch the status and output of any kernel | `control/fetch.txt`, first line = `user/kernel-slug` | `fetch` |
 
 Results land in `results/<kernel-slug>/`: `status.txt`, the run log, `report.json`, `candidates.csv`, `fork_map.png`.
