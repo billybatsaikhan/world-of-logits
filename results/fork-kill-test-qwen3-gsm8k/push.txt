@@ -1,0 +1,4 @@
+2026-12-08T14:29:42Z push billybato/fork-kill-test-qwen3-gsm8k on NvidiaTeslaP100
+⚠ Warning: 'NvidiaTeslaP100' is retired.
+  Sessions run on the default GPU (NvidiaTeslaT4) instead.
+Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/billybato/fork-kill-test-qwen3-gsm8k
