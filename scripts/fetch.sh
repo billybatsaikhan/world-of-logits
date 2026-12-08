@@ -9,3 +9,6 @@ date -u +"%Y-%m-%dT%H:%M:%SZ" > "$DIR/fetched_at.txt"
 # keep the repo small: drop big binary outputs, keep the log, json, csv and png
 find "$DIR" -name "*.npy" -delete
 ls -la "$DIR"
+# account overview: your most recently run kernels, to spot anything holding the GPU
+mkdir -p results/_account
+kag kernels list --mine --sort-by dateRun --page-size 10 > results/_account/recent_kernels.txt
