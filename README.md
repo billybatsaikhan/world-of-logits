@@ -1,0 +1,13 @@
+# fork-research
+
+Research on fork tokens: token positions where picking a different token changes whether an LLM's final answer is right.
+
+GitHub Actions run the experiments on Kaggle GPUs, so a run can be started and read from any device.
+
+| To do this | Change this file | Workflow |
+|---|---|---|
+| Start a run of an experiment | `control/run.txt`, first line = experiment folder, such as `experiments/fork_kill_test` | `run` pushes to Kaggle on a T4, waits up to about 5.5 hours, then saves results |
+| Fetch the status and output of any kernel | `control/fetch.txt`, first line = `user/kernel-slug` | `fetch` |
+
+Results land in `results/<kernel-slug>/`: `status.txt`, the run log, `report.json`, `candidates.csv`, `fork_map.png`.
+Secrets needed: `KAGGLE_USERNAME`, `KAGGLE_KEY`.

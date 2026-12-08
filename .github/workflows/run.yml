@@ -1,0 +1,34 @@
+name: run
+on:
+  push:
+    branches: [main]
+    paths: [control/run.txt]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: kaggle-run
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q kaggle
+      - name: kaggle
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_SECRET: ${{ secrets.KAGGLE_KEY }}
+        run: bash scripts/run.sh "$(head -n1 control/run.txt | tr -d "[:space:]")"
+      - name: commit results
+        if: always()
+        run: |
+          git config user.name "kaggle-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          git commit -m "run results: $(head -n1 control/run.txt)" || echo "nothing new"
+          git pull --rebase -q || true
+          git push
