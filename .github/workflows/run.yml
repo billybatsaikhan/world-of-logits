@@ -6,7 +6,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: kaggle-run
+concurrency:
+  group: kaggle-run
+  cancel-in-progress: true
 jobs:
   run:
     runs-on: ubuntu-latest

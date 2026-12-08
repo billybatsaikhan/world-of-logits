@@ -1,1 +1,1 @@
-NvidiaTeslaP100
+NvidiaTeslaT4
