@@ -1,6 +1,6 @@
 {
-  "id": "billybato/fork-kill-test-v2",
-  "title": "Fork kill test v2",
+  "id": "billybato/fork-kill-test-qwen3-gsm8k",
+  "title": "Fork kill test Qwen3 GSM8K",
   "code_file": "fork_kill_test.py",
   "language": "python",
   "kernel_type": "script",
