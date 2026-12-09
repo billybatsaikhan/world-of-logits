@@ -5,7 +5,7 @@ source "$(dirname "$0")/kag.sh"
 SLUG="$1"; DIR="results/${SLUG#*/}"; mkdir -p "$DIR"
 git config user.name "kaggle-bot"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-post() { git add results; git commit -q -m "$1" || true; git pull -q --rebase || true; git push -q || true; }
+post() { git add results; git commit -q -m "$1" || true; for i in 1 2 3; do git pull -q --rebase || { git rebase --abort; git pull -q --rebase -X theirs; }; git push -q && break; sleep 5; done; }
 deadline=$(( $(date +%s) + 330*60 )); n=0
 while [ "$(date +%s)" -lt "$deadline" ]; do
   st=$(kag kernels status "$SLUG")
