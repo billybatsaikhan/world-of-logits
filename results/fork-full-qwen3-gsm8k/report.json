@@ -1,0 +1,90 @@
+{
+  "config": {
+    "MODEL": "Qwen/Qwen3-0.6B",
+    "SCREEN_MAX": 320,
+    "SCREEN_CHUNK": 40,
+    "SAMPLES": 16,
+    "ACC_LO": 0.2,
+    "ACC_HI": 0.8,
+    "N_GT_Q": 40,
+    "MIN_ALT_P": 0.05,
+    "MAX_POS_PER_Q": 30,
+    "S": 16,
+    "MAX_NEW": 320,
+    "TEMP": 0.7,
+    "BATCH": 64,
+    "LAYERS": [
+      14,
+      -1
+    ],
+    "PCA_DIM": 32,
+    "SEED": 0,
+    "FORK_THETA": 0.5,
+    "FORK_TVD": 0.5,
+    "BUDGET_H": 10.0,
+    "RESERVE_H": 1.0,
+    "SCREEN_BUDGET_H": 2.0
+  },
+  "kill": {
+    "A4_min_reliability": 0.5,
+    "A1_min_fork_share": 0.02,
+    "A1_max_fork_share": 0.3,
+    "A2_max_entropy_auc": 0.8,
+    "A3_min_hidden_auc": 0.6,
+    "A3_min_auc_gain": 0.05,
+    "B_min_auc_gain_over_entropy": 0.05
+  },
+  "hours": 1.84,
+  "n_screened": 320,
+  "screen_accuracy": 0.36796875,
+  "n_gt_questions": 40,
+  "n_positions": 1005,
+  "n_free_rows": 97434,
+  "A4_split_half_r": 0.4719807452730974,
+  "A4_reliability": 0.6412865749619987,
+  "free_data_average_effect_dml": -0.005326119691690827,
+  "free_data_naive_gap": -0.008234812340650377,
+  "fork_right": {
+    "fork_share": 0.08656716417910448,
+    "n_forks": 87,
+    "entropy_auc": 0.41584654295945706,
+    "hidden_probe_auc": 0.5678511506773847,
+    "logit_probe_auc": 0.5459770114942528,
+    "dml_free_auc": 0.5042007863170812,
+    "tlearner_free_auc": 0.4645656474594947,
+    "entropy_auc_within_q": 0.4656135932104391,
+    "n_q_with_both": 31,
+    "hidden_probe_auc_within_q": 0.5524136222281194,
+    "logit_probe_auc_within_q": 0.5301182386855586,
+    "dml_free_auc_within_q": 0.49972465216905654,
+    "tlearner_free_auc_within_q": 0.4798579572427969
+  },
+  "fork_answer": {
+    "fork_share": 0.2885572139303483,
+    "n_forks": 290,
+    "entropy_auc": 0.5675910296599951,
+    "hidden_probe_auc": 0.6266795273691825,
+    "logit_probe_auc": 0.5728285507595853,
+    "dml_free_auc": 0.5064118639980709,
+    "tlearner_free_auc": 0.4595997106341934,
+    "entropy_auc_within_q": 0.5404094936038943,
+    "n_q_with_both": 38,
+    "hidden_probe_auc_within_q": 0.5943092644367659,
+    "logit_probe_auc_within_q": 0.5646697471292769,
+    "dml_free_auc_within_q": 0.4700043711624002,
+    "tlearner_free_auc_within_q": 0.4854543576608425
+  },
+  "spearman_theta": {
+    "dml_free": -0.0031353347082209546,
+    "tlearner_free": 0.01861769712413599,
+    "minus_entropy": -0.005930136436782016
+  },
+  "verdict": {
+    "A4 labels reliable": true,
+    "A1 forks exist and are rare": true,
+    "A2 entropy does not already find forks": true,
+    "A3 hidden state beats logits on unseen questions": false,
+    "B free data DML detector beats entropy on unseen questions": true,
+    "B2 DML beats the plain T learner": true
+  }
+}
