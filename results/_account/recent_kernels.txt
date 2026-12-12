@@ -1,5 +1,6 @@
 ref                                           title                               author     lastRunTime                 totalVotes  
 --------------------------------------------  ----------------------------------  ---------  --------------------------  ----------  
+billybato/fork-v2-qwen3-gsm8k                 Fork v2 Qwen3 GSM8K                 BillyBato  2026-12-12 13:55:20.070000           0  
 billybato/fork-full-qwen3-gsm8k               Fork full Qwen3 GSM8K               BillyBato  2026-12-08 21:09:41.967000           0  
                                               [Private Notebook]                             2010-04-01 00:00:00                  0  
 billybato/arc-2026-agi2-exp48-hybrid-prog     ARC 2026 AGI2 exp48 hybrid prog     BillyBato  2026-10-28 02:13:45.060000           0  
@@ -9,4 +10,3 @@ billybato/arc-2026-agi3-exp41-base-dprime     ARC 2026 AGI3 exp41 base dprime   
 billybato/arc-2026-agi2-exp46-hybrid-judge    ARC 2026 AGI2 exp46 hybrid judge    BillyBato  2026-10-25 07:08:47.820000           0  
 billybato/arc-2026-agi2-exp47-lora-compress   ARC 2026 AGI2 exp47 lora compress   BillyBato  2026-10-25 06:32:50.047000           0  
 billybato/arc-2026-agi3-exp45-c5-world-model  ARC 2026 AGI3 exp45 c5 world model  BillyBato  2026-10-24 08:22:00.110000           0  
-billybato/arc-2026-agi2-exp44-judge-probe     ARC 2026 AGI2 exp44 judge probe     BillyBato  2026-10-24 06:47:32.007000           0  
