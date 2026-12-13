@@ -1,0 +1,51 @@
+[{"stream_name":"stderr","time":34.288384151,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":36.254270283,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":48.792368911,"data":"\rLoading weights:   0%|          | 0/311 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/311 [00:00\u003c02:19,  2.23it/s]\rLoading weights:  76%|███████▌  | 235/311 [00:00\u003c00:00, 562.55it/s]\rLoading weights: 100%|██████████| 311/311 [00:00\u003c00:00, 472.17it/s]\n"}
+,{"stream_name":"stdout","time":49.839235509,"data":"[    0.4 min] device Tesla T4\n"}
+,{"stream_name":"stderr","time":52.500459801,"data":"\rGenerating train split:   0%|          | 0/7473 [00:00\u003c?, ? examples/s]\rGenerating train split: 100%|██████████| 7473/7473 [00:00\u003c00:00, 84606.82 examples/s]\n"}
+,{"stream_name":"stderr","time":52.50576448,"data":"\rGenerating test split:   0%|          | 0/1319 [00:00\u003c?, ? examples/s]\rGenerating test split: 100%|██████████| 1319/1319 [00:00\u003c00:00, 285331.22 examples/s]\n"}
+,{"stream_name":"stdout","time":245.426650396,"data":"[    3.7 min] screened 40, 342 new tokens per second\n"}
+,{"stream_name":"stdout","time":404.625461057,"data":"[    6.3 min] screened 80, 419 new tokens per second\n"}
+,{"stream_name":"stdout","time":578.735356905,"data":"[    9.2 min] screened 120, 376 new tokens per second\n"}
+,{"stream_name":"stdout","time":729.059656634,"data":"[   11.7 min] screened 160, 396 new tokens per second\n"}
+,{"stream_name":"stdout","time":854.424186004,"data":"[   13.8 min] screened 200, 475 new tokens per second\n"}
+,{"stream_name":"stdout","time":1015.554530748,"data":"[   16.5 min] screened 240, 364 new tokens per second\n"}
+,{"stream_name":"stdout","time":1206.147934506,"data":"[   19.7 min] screened 280, 370 new tokens per second\n"}
+,{"stream_name":"stdout","time":1394.049460245,"data":"[   22.8 min] screened 320, 335 new tokens per second\n"}
+,{"stream_name":"stdout","time":1562.654542314,"data":"[   25.6 min] screened 360, 365 new tokens per second\n"}
+,{"stream_name":"stdout","time":1756.385550981,"data":"[   28.9 min] screened 400, 343 new tokens per second\n"}
+,{"stream_name":"stdout","time":1756.423418697,"data":"[   28.9 min] screened 400 questions, mean accuracy 0.35, 117 mixed outcome, 117 used for labels\n"}
+,{"stream_name":"stdout","time":2161.804455475,"data":"[   35.6 min] 51200 dense rows, 21848 free rows from mixed outcome questions\n"}
+,{"stream_name":"stderr","time":2574.450129487,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2574.451630854,"data":"  File \"/kaggle/src/script.py\", line 218, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":2574.451648454,"data":"    free_after_other = last_states(other_seqs) if other_seqs else np.zeros((0, len(LIDX), 1))\n"}
+,{"stream_name":"stderr","time":2574.451654333,"data":"                       ~~~~~~~~~~~^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2574.45165911,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n"}
+,{"stream_name":"stderr","time":2574.451664565,"data":"    return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2574.451669206,"data":"  File \"/kaggle/src/script.py\", line 144, in last_states\n"}
+,{"stream_name":"stderr","time":2574.451674456,"data":"    o = model(input_ids=ids.to(DEV), attention_mask=mask.to(DEV), position_ids=pos.to(DEV), output_hidden_states=True)\n"}
+,{"stream_name":"stderr","time":2574.451680018,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":2574.451697266,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2574.451707122,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2574.451709755,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":2574.451712791,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2574.451715232,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/generic.py\", line 943, in wrapper\n"}
+,{"stream_name":"stderr","time":2574.451717701,"data":"    output = func(self, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2574.451719999,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/qwen3/modeling_qwen3.py\", line 482, in forward\n"}
+,{"stream_name":"stderr","time":2574.451722458,"data":"    logits = self.lm_head(hidden_states[:, slice_indices, :])\n"}
+,{"stream_name":"stderr","time":2574.451724816,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\n"}
+,{"stream_name":"stderr","time":2574.451727185,"data":"    return self._call_impl(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2574.451729451,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2574.451731668,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\n"}
+,{"stream_name":"stderr","time":2574.451733995,"data":"    return forward_call(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2574.451736481,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/linear.py\", line 134, in forward\n"}
+,{"stream_name":"stderr","time":2574.451738876,"data":"    return F.linear(input, self.weight, self.bias)\n"}
+,{"stream_name":"stderr","time":2574.451741207,"data":"           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2574.451757394,"data":"torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 3.27 GiB. GPU 0 has a total capacity of 14.56 GiB of which 3.16 GiB is free. Including non-PyTorch memory, this process has 11.40 GiB memory in use. Of the allocated memory 8.03 GiB is allocated by PyTorch, and 3.25 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n"}
+,{"stream_name":"stderr","time":2581.557813416,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2581.557869943,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2581.805858607,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2581.805901572,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2582.639314327,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2583.815104569,"data":"[NbConvertApp] Writing 453675 bytes to __results__.html\n"}
+]
