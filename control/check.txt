@@ -1,1 +1,2 @@
 # one user/kernel-slug per line, checked every hour until it finishes
+billybato/fork-v2-qwen3-gsm8k

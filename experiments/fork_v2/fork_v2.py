@@ -141,7 +141,8 @@ def last_states(seqs):
         for r, i in enumerate(idx):
             s = seqs[i]; ids[r, L - len(s):] = torch.tensor(s); mask[r, L - len(s):] = 1
         pos = (mask.cumsum(1) - 1).clamp(min=0)
-        o = model(input_ids=ids.to(DEV), attention_mask=mask.to(DEV), position_ids=pos.to(DEV), output_hidden_states=True)
+        # the inner transformer only, so no scores over the whole vocabulary are computed (that ran out of GPU memory)
+        o = model.model(input_ids=ids.to(DEV), attention_mask=mask.to(DEV), position_ids=pos.to(DEV), output_hidden_states=True)
         h = torch.stack([o.hidden_states[l][:, -1] for l in LIDX], 1).float().cpu().numpy()
         for r, i in enumerate(idx): out[i] = h[r]
     return out
