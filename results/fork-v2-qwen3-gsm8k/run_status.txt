@@ -77,3 +77,6 @@
 2026-12-14T02:49:21Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.QUEUED"
 2026-12-14T02:54:22Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.QUEUED"
 2026-12-14T02:59:22Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.QUEUED"
+2026-12-14T03:04:25Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.QUEUED"
+2026-12-14T03:09:26Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.QUEUED"
+2026-12-14T03:14:26Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.RUNNING"
