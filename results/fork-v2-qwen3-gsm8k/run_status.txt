@@ -98,3 +98,6 @@
 2026-12-14T04:34:50Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.RUNNING"
 2026-12-14T04:39:51Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.RUNNING"
 2026-12-14T04:44:52Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.RUNNING"
+2026-12-14T04:49:54Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.RUNNING"
+2026-12-14T04:54:55Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.RUNNING"
+2026-12-14T04:59:56Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.COMPLETE"

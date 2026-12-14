@@ -1,1 +1,1 @@
-billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.ERROR"
+billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.COMPLETE"
