@@ -1,0 +1,1 @@
+billybato/fork-full-qwen3-gsm8k has status "KernelWorkerStatus.COMPLETE"

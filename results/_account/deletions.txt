@@ -1,0 +1,2 @@
+2026-12-08T16:01:07Z delete billybato/fork-kill-test-qwen3-gsm8k
+Kernel billybato/fork-kill-test-qwen3-gsm8k deleted successfully

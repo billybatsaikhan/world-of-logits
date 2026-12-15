@@ -1,0 +1,3 @@
+2026-12-12T13:55:15Z Cannot access kernel 'billybato/fork-v2-qwen3-gsm8k' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel slug. The benchmark_task_slug returned by get_benchmark_leaderboard differs from the actual kernel slug — use the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLUG), not from the leaderboard. It can also occur if the notebook is private.
+2026-12-13T00:10:04Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.ERROR"
+2026-12-14T05:06:57Z billybato/fork-v2-qwen3-gsm8k has status "KernelWorkerStatus.COMPLETE"

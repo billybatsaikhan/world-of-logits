@@ -1,0 +1,43 @@
+name: check
+on:
+  schedule:
+    - cron: "17 * * * *"
+  push:
+    branches: [main]
+    paths: [control/check.txt]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: kaggle-check
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: skip if nothing to check
+        id: list
+        run: |
+          if grep -v '^#' control/check.txt 2>/dev/null | awk 'NF' | grep -q .; then echo "go=1" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.list.outputs.go == '1'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - if: steps.list.outputs.go == '1'
+        run: pip install -q kaggle six
+      - if: steps.list.outputs.go == '1'
+        name: kaggle
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_SECRET: ${{ secrets.KAGGLE_KEY }}
+        run: bash scripts/check.sh
+      - if: steps.list.outputs.go == '1'
+        name: commit results
+        run: |
+          git config user.name "kaggle-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results control/check.txt
+          git commit -m "hourly check" || echo "nothing new"
+          git pull --rebase -q || true
+          git push
